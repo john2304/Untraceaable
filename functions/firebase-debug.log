@@ -1,0 +1,291 @@
+[debug] [2025-04-15T23:22:35.710Z] ----------------------------------------------------------------------
+[debug] [2025-04-15T23:22:35.713Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\johnm\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only functions
+[debug] [2025-04-15T23:22:35.713Z] CLI Version:   14.1.0
+[debug] [2025-04-15T23:22:35.713Z] Platform:      win32
+[debug] [2025-04-15T23:22:35.713Z] Node Version:  v20.12.2
+[debug] [2025-04-15T23:22:35.713Z] Time:          Wed Apr 16 2025 00:22:35 GMT+0100 (British Summer Time)
+[debug] [2025-04-15T23:22:35.714Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-04-15T23:22:35.876Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-04-15T23:22:35.877Z] > authorizing via signed-in user (johnmackinnon3005@gmail.com)
+[debug] [2025-04-15T23:22:35.877Z] [iam] checking project untraceaable for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]
+[debug] [2025-04-15T23:22:35.878Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:35.878Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:35.879Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable:testIamPermissions [none]
+[debug] [2025-04-15T23:22:35.879Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable:testIamPermissions x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:22:35.879Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2025-04-15T23:22:36.550Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable:testIamPermissions 200
+[debug] [2025-04-15T23:22:36.550Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2025-04-15T23:22:36.550Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:36.551Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:36.551Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/untraceaable/serviceAccounts/untraceaable@appspot.gserviceaccount.com:testIamPermissions [none]
+[debug] [2025-04-15T23:22:36.551Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/untraceaable/serviceAccounts/untraceaable@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2025-04-15T23:22:37.186Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/untraceaable/serviceAccounts/untraceaable@appspot.gserviceaccount.com:testIamPermissions 200
+[debug] [2025-04-15T23:22:37.186Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/untraceaable/serviceAccounts/untraceaable@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[info] 
+[info] === Deploying to 'untraceaable'...
+[info] 
+[info] i  deploying functions 
+[info] +  functions: Finished running predeploy script. 
+[debug] [2025-04-15T23:22:37.189Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:37.189Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:37.189Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable [none]
+[debug] [2025-04-15T23:22:37.370Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable 200
+[debug] [2025-04-15T23:22:37.371Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable {"projectNumber":"837945185254","projectId":"untraceaable","lifecycleState":"ACTIVE","name":"Untraceaable","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-04-10T16:42:46.245157Z"}
+[info] i  functions: preparing codebase default for deployment 
+[info] i  functions: ensuring required API cloudfunctions.googleapis.com is enabled... 
+[debug] [2025-04-15T23:22:37.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:37.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:37.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:37.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[info] i  functions: ensuring required API cloudbuild.googleapis.com is enabled... 
+[debug] [2025-04-15T23:22:37.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:37.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[info] i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled... 
+[debug] [2025-04-15T23:22:37.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:37.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:37.373Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-04-15T23:22:37.373Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:22:37.373Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/runtimeconfig.googleapis.com [none]
+[debug] [2025-04-15T23:22:37.373Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/runtimeconfig.googleapis.com x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:22:37.374Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com [none]
+[debug] [2025-04-15T23:22:37.374Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:22:37.375Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com [none]
+[debug] [2025-04-15T23:22:37.375Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:22:38.180Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/runtimeconfig.googleapis.com 200
+[debug] [2025-04-15T23:22:38.180Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2025-04-15T23:22:38.185Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com 200
+[debug] [2025-04-15T23:22:38.185Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com [omitted]
+[warn] !  functions: missing required API cloudbuild.googleapis.com. Enabling now... 
+[debug] [2025-04-15T23:22:38.185Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:38.185Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:38.185Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com:enable [none]
+[debug] [2025-04-15T23:22:38.185Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com:enable x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:22:38.190Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com 200
+[debug] [2025-04-15T23:22:38.190Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com [omitted]
+[warn] !  artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now... 
+[debug] [2025-04-15T23:22:38.190Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:38.190Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:38.191Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com:enable [none]
+[debug] [2025-04-15T23:22:38.191Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com:enable x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:22:38.192Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudfunctions.googleapis.com 200
+[debug] [2025-04-15T23:22:38.192Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudfunctions.googleapis.com [omitted]
+[info] +  functions: required API cloudfunctions.googleapis.com is enabled 
+[debug] [2025-04-15T23:22:39.272Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com:enable 200
+[debug] [2025-04-15T23:22:39.273Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com:enable [omitted]
+[debug] [2025-04-15T23:22:39.359Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com:enable 200
+[debug] [2025-04-15T23:22:39.360Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com:enable [omitted]
+[debug] [2025-04-15T23:22:49.280Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:49.280Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:49.280Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com [none]
+[debug] [2025-04-15T23:22:49.280Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:22:49.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:49.372Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:49.372Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com [none]
+[debug] [2025-04-15T23:22:49.372Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:22:50.079Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com 200
+[debug] [2025-04-15T23:22:50.079Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudbuild.googleapis.com [omitted]
+[info] +  functions: required API cloudbuild.googleapis.com is enabled 
+[debug] [2025-04-15T23:22:50.168Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com 200
+[debug] [2025-04-15T23:22:50.168Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/artifactregistry.googleapis.com [omitted]
+[info] +  artifactregistry: required API artifactregistry.googleapis.com is enabled 
+[debug] [2025-04-15T23:22:50.170Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:50.170Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:50.170Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/untraceaable/adminSdkConfig [none]
+[debug] [2025-04-15T23:22:50.429Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/untraceaable/adminSdkConfig 200
+[debug] [2025-04-15T23:22:50.430Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/untraceaable/adminSdkConfig {"projectId":"untraceaable","storageBucket":"untraceaable.firebasestorage.app"}
+[debug] [2025-04-15T23:22:50.430Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:50.430Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:22:50.430Z] >>> [apiv2][query] GET https://runtimeconfig.googleapis.com/v1beta1/projects/untraceaable/configs [none]
+[debug] [2025-04-15T23:22:50.702Z] <<< [apiv2][status] GET https://runtimeconfig.googleapis.com/v1beta1/projects/untraceaable/configs 200
+[debug] [2025-04-15T23:22:50.702Z] <<< [apiv2][body] GET https://runtimeconfig.googleapis.com/v1beta1/projects/untraceaable/configs {}
+[debug] [2025-04-15T23:22:50.703Z] Validating nodejs source
+[warn] !  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory. 
+[warn] !  functions: Please note that there will be breaking changes when you upgrade. 
+[debug] [2025-04-15T23:22:52.605Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "lint": "eslint .",
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^11.0.1",
+    "firebase-functions": "^4.0.0",
+    "mqtt": "^4.3.7",
+    "axios": "^1.3.4"
+  },
+  "devDependencies": {
+    "eslint": "^8.15.0",
+    "eslint-config-google": "^0.14.0",
+    "firebase-functions-test": "^3.1.0"
+  },
+  "private": true
+}
+[debug] [2025-04-15T23:22:52.605Z] Building nodejs source
+[info] i  functions: Loading and analyzing source code for codebase default to determine what to deploy 
+[info] i  functions: You are using a version of firebase-functions SDK (4.9.0) that does not have support for the newest Firebase Extensions features. Please update firebase-functions SDK to >=5.1.0 to use them correctly 
+[debug] [2025-04-15T23:22:52.606Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-04-15T23:22:52.617Z] Found firebase-functions binary at 'C:\Users\johnm\OneDrive\Documents\UNI\year4\dis\untraceaable-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8788
+
+[debug] [2025-04-15T23:22:53.419Z] Got response from /__/functions.yaml {"endpoints":{"mqttBridge":{"platform":"gcfv1","availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"serviceAccountEmail":null,"vpc":null,"scheduleTrigger":{"schedule":"every 5 minutes","retryConfig":{"retryCount":null,"maxDoublings":null,"maxRetryDuration":null,"maxBackoffDuration":null,"minBackoffDuration":null},"timeZone":null},"labels":{},"entryPoint":"mqttBridge"}},"specVersion":"v1alpha1","requiredAPIs":[{"api":"cloudscheduler.googleapis.com","reason":"Needed for scheduled functions."}]}
+[info] i  functions: preparing functions directory for uploading... 
+[info] i  functions: packaged C:\Users\johnm\OneDrive\Documents\UNI\year4\dis\untraceaable-app\functions (78.83 KB) for uploading 
+[debug] [2025-04-15T23:23:03.469Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:03.469Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:03.469Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/-/functions [none]
+[debug] [2025-04-15T23:23:04.064Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/-/functions 200
+[debug] [2025-04-15T23:23:04.065Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/-/functions {}
+[debug] [2025-04-15T23:23:04.065Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:04.065Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:04.065Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/untraceaable/locations/-/functions filter=environment%3D%22GEN_2%22
+[debug] [2025-04-15T23:23:05.011Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/untraceaable/locations/-/functions 200
+[debug] [2025-04-15T23:23:05.011Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/untraceaable/locations/-/functions {}
+[info] i  functions: ensuring required API cloudscheduler.googleapis.com is enabled... 
+[debug] [2025-04-15T23:23:05.012Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:05.013Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:05.013Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com [none]
+[debug] [2025-04-15T23:23:05.013Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:23:05.813Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com 200
+[debug] [2025-04-15T23:23:05.813Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com [omitted]
+[warn] !  functions: missing required API cloudscheduler.googleapis.com. Enabling now... 
+[debug] [2025-04-15T23:23:05.813Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:05.813Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:05.814Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com:enable [none]
+[debug] [2025-04-15T23:23:05.814Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com:enable x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:23:06.868Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com:enable 200
+[debug] [2025-04-15T23:23:06.868Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com:enable [omitted]
+[debug] [2025-04-15T23:23:16.869Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:16.870Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:16.870Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com [none]
+[debug] [2025-04-15T23:23:16.870Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com x-goog-quota-user=projects/untraceaable
+[debug] [2025-04-15T23:23:17.669Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com 200
+[debug] [2025-04-15T23:23:17.669Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/untraceaable/services/cloudscheduler.googleapis.com [omitted]
+[info] +  functions: required API cloudscheduler.googleapis.com is enabled 
+[debug] [2025-04-15T23:23:17.673Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:17.673Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:17.673Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable [none]
+[debug] [2025-04-15T23:23:18.452Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable 200
+[debug] [2025-04-15T23:23:18.452Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/untraceaable {"projectNumber":"837945185254","projectId":"untraceaable","lifecycleState":"ACTIVE","name":"Untraceaable","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-04-10T16:42:46.245157Z"}
+[debug] [2025-04-15T23:23:18.453Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:18.453Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:18.453Z] >>> [apiv2][query] POST https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/us-central1/functions:generateUploadUrl [none]
+[debug] [2025-04-15T23:23:18.454Z] >>> [apiv2][body] POST https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/us-central1/functions:generateUploadUrl {}
+[debug] [2025-04-15T23:23:28.068Z] <<< [apiv2][status] POST https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/us-central1/functions:generateUploadUrl 200
+[debug] [2025-04-15T23:23:28.068Z] <<< [apiv2][body] POST https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/us-central1/functions:generateUploadUrl {"uploadUrl":"https://storage.googleapis.com/uploads-731508376812.us-central1.cloudfunctions.appspot.com/b497cf04-8af1-4d87-a14f-657806b271d0.zip?GoogleAccessId=service-837945185254@gcf-admin-robot.iam.gserviceaccount.com&Expires=1744761208&Signature=r0qdcfZR6ptL8XCrvMibJ80oLs6GD8LCf3aGenR88vqER2H1r7WLOki9MqQwLOITs0qU%2FVFMt6NB3%2BnM2EAkoMyb0%2F51tQIH8taJ94JNruuojq7QklSy9EsDSNm5fogtEWsxOPoecC0MUulyXHYLnW353ITbm1AWTYeYBp2qMlg6Dzu0CC2nVRM3dCuo8RHUGkzUOMw4LI2R9aYz4U6khvAhxW0OiCOt6cMF%2FnWnuB2pKVVu9KHUDRqeFriDwUMUt7bC3SFpBFejVPoOwzjjkZGdKmLRySgUk5%2FH5WiXXuuqOcd3Sn5Mp4TcHSeuymV3ef4HXSy%2FAzacnu9gc2oxwA%3D%3D"}
+[debug] [2025-04-15T23:23:28.069Z] >>> [apiv2][query] PUT https://storage.googleapis.com/uploads-731508376812.us-central1.cloudfunctions.appspot.com/b497cf04-8af1-4d87-a14f-657806b271d0.zip GoogleAccessId=service-837945185254%40gcf-admin-robot.iam.gserviceaccount.com&Expires=1744761208&Signature=r0qdcfZR6ptL8XCrvMibJ80oLs6GD8LCf3aGenR88vqER2H1r7WLOki9MqQwLOITs0qU%2FVFMt6NB3%2BnM2EAkoMyb0%2F51tQIH8taJ94JNruuojq7QklSy9EsDSNm5fogtEWsxOPoecC0MUulyXHYLnW353ITbm1AWTYeYBp2qMlg6Dzu0CC2nVRM3dCuo8RHUGkzUOMw4LI2R9aYz4U6khvAhxW0OiCOt6cMF%2FnWnuB2pKVVu9KHUDRqeFriDwUMUt7bC3SFpBFejVPoOwzjjkZGdKmLRySgUk5%2FH5WiXXuuqOcd3Sn5Mp4TcHSeuymV3ef4HXSy%2FAzacnu9gc2oxwA%3D%3D
+[debug] [2025-04-15T23:23:28.069Z] >>> [apiv2][body] PUT https://storage.googleapis.com/uploads-731508376812.us-central1.cloudfunctions.appspot.com/b497cf04-8af1-4d87-a14f-657806b271d0.zip [stream]
+[debug] [2025-04-15T23:23:28.606Z] <<< [apiv2][status] PUT https://storage.googleapis.com/uploads-731508376812.us-central1.cloudfunctions.appspot.com/b497cf04-8af1-4d87-a14f-657806b271d0.zip 200
+[debug] [2025-04-15T23:23:28.606Z] <<< [apiv2][body] PUT https://storage.googleapis.com/uploads-731508376812.us-central1.cloudfunctions.appspot.com/b497cf04-8af1-4d87-a14f-657806b271d0.zip [omitted]
+[info] +  functions: functions folder uploaded successfully 
+[info] i  functions: creating Node.js 22 (1st Gen) function mqttBridge(us-central1)... 
+[debug] [2025-04-15T23:23:28.608Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:28.608Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:28.608Z] >>> [apiv2][query] POST https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/us-central1/functions [none]
+[debug] [2025-04-15T23:23:28.608Z] >>> [apiv2][body] POST https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/us-central1/functions {"name":"projects/untraceaable/locations/us-central1/functions/mqttBridge","sourceUploadUrl":"https://storage.googleapis.com/uploads-731508376812.us-central1.cloudfunctions.appspot.com/b497cf04-8af1-4d87-a14f-657806b271d0.zip?GoogleAccessId=service-837945185254@gcf-admin-robot.iam.gserviceaccount.com&Expires=1744761208&Signature=r0qdcfZR6ptL8XCrvMibJ80oLs6GD8LCf3aGenR88vqER2H1r7WLOki9MqQwLOITs0qU%2FVFMt6NB3%2BnM2EAkoMyb0%2F51tQIH8taJ94JNruuojq7QklSy9EsDSNm5fogtEWsxOPoecC0MUulyXHYLnW353ITbm1AWTYeYBp2qMlg6Dzu0CC2nVRM3dCuo8RHUGkzUOMw4LI2R9aYz4U6khvAhxW0OiCOt6cMF%2FnWnuB2pKVVu9KHUDRqeFriDwUMUt7bC3SFpBFejVPoOwzjjkZGdKmLRySgUk5%2FH5WiXXuuqOcd3Sn5Mp4TcHSeuymV3ef4HXSy%2FAzacnu9gc2oxwA%3D%3D","entryPoint":"mqttBridge","runtime":"nodejs22","dockerRegistry":"ARTIFACT_REGISTRY","labels":{"deployment-tool":"cli-firebase","deployment-scheduled":"true","firebase-functions-hash":"a3ac4c15e2f9a1228f03c307416a5c2067e53b08"},"eventTrigger":{"eventType":"google.pubsub.topic.publish","resource":"projects/untraceaable/topics/firebase-schedule-mqttBridge-us-central1"},"minInstances":null,"maxInstances":null,"ingressSettings":null,"environmentVariables":{"FIREBASE_CONFIG":"{\"projectId\":\"untraceaable\",\"storageBucket\":\"untraceaable.firebasestorage.app\"}","GCLOUD_PROJECT":"untraceaable","EVENTARC_CLOUD_EVENT_SOURCE":"projects/untraceaable/locations/us-central1/functions/mqttBridge"},"serviceAccountEmail":null,"availableMemoryMb":null,"timeout":null,"vpcConnector":null,"vpcConnectorEgressSettings":null,"buildEnvironmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""}}
+[debug] [2025-04-15T23:23:30.475Z] <<< [apiv2][status] POST https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/us-central1/functions 400
+[debug] [2025-04-15T23:23:30.475Z] <<< [apiv2][body] POST https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/us-central1/functions {"error":{"code":400,"message":"Failed to create 1st Gen function projects/untraceaable/locations/us-central1/functions/mqttBridge: Default service account '837945185254-compute@developer.gserviceaccount.com' doesn't exist. Please recreate this account or specify a different account. Please visit https://cloud.google.com/functions/docs/troubleshooting for in-depth troubleshooting documentation.","status":"FAILED_PRECONDITION"}}
+[warn] !  functions: failed to create function projects/untraceaable/locations/us-central1/functions/mqttBridge 
+[error] Failed to create function projects/untraceaable/locations/us-central1/functions/mqttBridge
+[debug] [2025-04-15T23:23:30.482Z] Total Function Deployment time: 1868
+[debug] [2025-04-15T23:23:30.482Z] 1 Functions Deployed
+[debug] [2025-04-15T23:23:30.482Z] 1 Functions Errored
+[debug] [2025-04-15T23:23:30.482Z] 0 Function Deployments Aborted
+[debug] [2025-04-15T23:23:30.482Z] Average Function Deployment time: 1868
+[info] 
+[info] Functions deploy had errors with the following functions:
+	mqttBridge(us-central1)
+[debug] [2025-04-15T23:23:30.540Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:30.540Z] Checked if tokens are valid: true, expires at: 1744761664999
+[debug] [2025-04-15T23:23:30.540Z] >>> [apiv2][query] GET https://artifactregistry.googleapis.com/v1/projects/untraceaable/locations/us-central1/repositories/gcf-artifacts [none]
+[debug] [2025-04-15T23:23:31.313Z] <<< [apiv2][status] GET https://artifactregistry.googleapis.com/v1/projects/untraceaable/locations/us-central1/repositories/gcf-artifacts 404
+[debug] [2025-04-15T23:23:31.313Z] <<< [apiv2][body] GET https://artifactregistry.googleapis.com/v1/projects/untraceaable/locations/us-central1/repositories/gcf-artifacts {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2025-04-15T23:23:31.313Z] Failed to check artifact cleanup policy for region us-central1: Request to https://artifactregistry.googleapis.com/v1/projects/untraceaable/locations/us-central1/repositories/gcf-artifacts had HTTP Error: 404, Requested entity was not found. {"name":"FirebaseError","children":[],"context":{"body":{"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}},"response":{"statusCode":404}},"exit":1,"message":"Request to https://artifactregistry.googleapis.com/v1/projects/untraceaable/locations/us-central1/repositories/gcf-artifacts had HTTP Error: 404, Requested entity was not found.","status":404}
+[debug] [2025-04-15T23:23:31.313Z] Functions deploy failed.
+[debug] [2025-04-15T23:23:31.313Z] {
+  "endpoint": {
+    "id": "mqttBridge",
+    "project": "untraceaable",
+    "region": "us-central1",
+    "entryPoint": "mqttBridge",
+    "platform": "gcfv1",
+    "runtime": "nodejs22",
+    "scheduleTrigger": {
+      "schedule": "every 5 minutes",
+      "timeZone": null,
+      "retryConfig": {
+        "maxBackoffSeconds": null,
+        "minBackoffSeconds": null,
+        "maxRetrySeconds": null,
+        "retryCount": null,
+        "maxDoublings": null
+      }
+    },
+    "labels": {
+      "deployment-tool": "cli-firebase"
+    },
+    "serviceAccount": null,
+    "ingressSettings": null,
+    "availableMemoryMb": null,
+    "timeoutSeconds": null,
+    "maxInstances": null,
+    "minInstances": null,
+    "vpc": null,
+    "environmentVariables": {
+      "FIREBASE_CONFIG": "{\"projectId\":\"untraceaable\",\"storageBucket\":\"untraceaable.firebasestorage.app\"}",
+      "GCLOUD_PROJECT": "untraceaable",
+      "EVENTARC_CLOUD_EVENT_SOURCE": "projects/untraceaable/locations/us-central1/functions/mqttBridge"
+    },
+    "codebase": "default",
+    "targetedByOnly": false,
+    "hash": "a3ac4c15e2f9a1228f03c307416a5c2067e53b08"
+  },
+  "op": "create",
+  "original": {
+    "name": "FirebaseError",
+    "children": [],
+    "context": {
+      "function": "projects/untraceaable/locations/us-central1/functions/mqttBridge"
+    },
+    "exit": 1,
+    "message": "Failed to create function projects/untraceaable/locations/us-central1/functions/mqttBridge",
+    "original": {
+      "name": "FirebaseError",
+      "children": [],
+      "context": {
+        "body": {
+          "error": {
+            "code": 400,
+            "message": "Failed to create 1st Gen function projects/untraceaable/locations/us-central1/functions/mqttBridge: Default service account '837945185254-compute@developer.gserviceaccount.com' doesn't exist. Please recreate this account or specify a different account. Please visit https://cloud.google.com/functions/docs/troubleshooting for in-depth troubleshooting documentation.",
+            "status": "FAILED_PRECONDITION"
+          }
+        },
+        "response": {
+          "statusCode": 400
+        }
+      },
+      "exit": 1,
+      "message": "Request to https://cloudfunctions.googleapis.com/v1/projects/untraceaable/locations/us-central1/functions had HTTP Error: 400, Failed to create 1st Gen function projects/untraceaable/locations/us-central1/functions/mqttBridge: Default service account '837945185254-compute@developer.gserviceaccount.com' doesn't exist. Please recreate this account or specify a different account. Please visit https://cloud.google.com/functions/docs/troubleshooting for in-depth troubleshooting documentation.",
+      "status": 400
+    },
+    "status": 400,
+    "code": 400
+  }
+}
+[debug] [2025-04-15T23:23:31.337Z] Error: Failed to create function mqttBridge in region us-central1
+    at C:\Users\johnm\AppData\Roaming\npm\node_modules\firebase-tools\lib\deploy\functions\release\fabricator.js:52:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Fabricator.createV1Function (C:\Users\johnm\AppData\Roaming\npm\node_modules\firebase-tools\lib\deploy\functions\release\fabricator.js:182:32)
+    at async Fabricator.createEndpoint (C:\Users\johnm\AppData\Roaming\npm\node_modules\firebase-tools\lib\deploy\functions\release\fabricator.js:134:13)
+    at async handle (C:\Users\johnm\AppData\Roaming\npm\node_modules\firebase-tools\lib\deploy\functions\release\fabricator.js:89:17)
+[error] 
+[error] Error: There was an error deploying functions

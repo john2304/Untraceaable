@@ -1,0 +1,10 @@
+# Node modules
+node_modules/
+
+# Local files
+*.local
+
+# Firebase / Google Cloud secrets
+firebase-adminsdk*.json
+*.env
+.env

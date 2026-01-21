@@ -1,0 +1,1 @@
+// Constants like UUIDs, BLE settings
